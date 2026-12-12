@@ -1,0 +1,12 @@
+/* TLY Pay at checkout: the asset icon row beside the title and the closed payment window notice. */
+.payment-option label img[src^="data:image/svg+xml"] {
+    height: 24px;
+    width: auto;
+    max-height: 24px;
+    margin-left: 0.5rem;
+    vertical-align: middle;
+}
+
+.tlypay-checkout-notice {
+    margin: 0 0 1rem;
+}

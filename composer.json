@@ -1,0 +1,18 @@
+{
+    "name": "tly-pay/prestashop-module",
+    "description": "TLY Pay payment integration for PrestaShop",
+    "type": "prestashop-module",
+    "version": "1.0.0",
+    "license": "AFL-3.0",
+    "require": {
+        "php": ">=8.3",
+        "ext-curl": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "TlyPay\\PrestaShop\\": "src/"
+        }
+    }
+}

@@ -1,0 +1,1303 @@
+/* TLY Pay back office: onboarding banner, Orders view and Settings tab (PrestaShop new theme). */
+
+/* Onboarding banner on the Dashboard until the store connects. */
+.tlypay-ps-setup-banner {
+    border: 1px solid #dcdcde;
+    border-radius: 12px;
+    margin: 16px 0 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 20px;
+    border-left-color: #5989fe;
+    background: linear-gradient(135deg, #f5f8ff 0%, #fff 60%);
+}
+
+.tlypay-ps-setup-banner__mark {
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.08), 0 0 0 1px rgba(89, 137, 254, 0.18);
+}
+
+.tlypay-ps-setup-banner__mark img {
+    width: 52px;
+    height: auto;
+}
+
+.tlypay-ps-setup-banner__body {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.tlypay-ps-setup-banner__title {
+    margin: 0 0 4px;
+    font-size: 16px;
+    line-height: 1.3;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.tlypay-ps-setup-banner__text {
+    margin: 0 0 12px;
+    color: #50575e;
+}
+
+.tlypay-ps-setup-banner__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 16px;
+    margin: 0;
+}
+
+.tlypay-ps-setup-banner__actions .button-primary,
+.tlypay-ps-admin .button-primary {
+    background: #5989fe;
+    border-color: #4a78eb;
+}
+
+.tlypay-ps-setup-banner__actions .button-primary:hover,
+.tlypay-ps-setup-banner__actions .button-primary:focus,
+.tlypay-ps-admin .button-primary:hover,
+.tlypay-ps-admin .button-primary:focus {
+    background: #4a78eb;
+    border-color: #3d68d6;
+}
+
+/* Settings page. */
+.tlypay-ps-admin {
+    max-width: 960px;
+}
+
+.tlypay-ps-hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 24px;
+    margin: 16px 0 0;
+    padding: 24px;
+    border: 1px solid #dcdcde;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #f5f8ff 0%, #fff 55%);
+}
+
+.tlypay-ps-hero__brand {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-width: 0;
+}
+
+.tlypay-ps-hero__mark {
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.08), 0 0 0 1px rgba(89, 137, 254, 0.18);
+}
+
+.tlypay-ps-hero__mark img {
+    width: 48px;
+    height: auto;
+}
+
+.tlypay-ps-admin .tlypay-ps-hero__title {
+    margin: 0 0 4px;
+    padding: 0;
+    font-size: 22px;
+    line-height: 1.25;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.tlypay-ps-hero__subtitle {
+    margin: 0;
+    font-size: 13px;
+    color: #646970;
+}
+
+.tlypay-ps-hero__status {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.tlypay-ps-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.tlypay-ps-status__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: currentcolor;
+}
+
+.tlypay-ps-status--ok {
+    color: #0a7d4b;
+    background: #e6f6ee;
+}
+
+.tlypay-ps-status--pending {
+    color: #9a5b00;
+    background: #fff4e0;
+}
+
+.tlypay-ps-status--warn {
+    color: #b32d2e;
+    background: #fcebeb;
+}
+
+.tlypay-ps-status--off {
+    color: #3c5bb5;
+    background: #e9effe;
+}
+
+.tlypay-ps-status--muted {
+    color: #646970;
+    background: #f0f0f1;
+}
+
+.tlypay-ps-admin .wp-header-end {
+    margin: 0;
+}
+
+.tlypay-ps-panels {
+    display: grid;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.tlypay-ps-panel {
+    padding: 24px;
+    border: 1px solid #dcdcde;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.tlypay-ps-admin .tlypay-ps-panel__title {
+    margin: 0 0 8px;
+    font-size: 16px;
+    line-height: 1.3;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.tlypay-ps-panel p {
+    margin: 0 0 12px;
+    color: #3c434a;
+}
+
+.tlypay-ps-panel ol {
+    margin: 0 0 12px 20px;
+    color: #3c434a;
+}
+
+.tlypay-ps-panel ol li {
+    margin-bottom: 6px;
+}
+
+.tlypay-ps-panel form p:last-child {
+    margin-bottom: 0;
+}
+
+.tlypay-ps-panel .notice.inline {
+    margin: 0 0 12px;
+}
+
+.tlypay-ps-inline-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    margin: 0 0 12px;
+}
+
+.tlypay-ps-inline-form label {
+    font-weight: 500;
+}
+
+.tlypay-ps-panel .tlypay-ps-panel__hint {
+    margin: 0;
+    font-size: 12px;
+}
+
+/* Advanced panel: collapsed site switch and disconnect. */
+.tlypay-ps-panel.tlypay-ps-advanced {
+    padding: 0;
+}
+
+.tlypay-ps-advanced > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 0;
+    padding: 24px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.tlypay-ps-advanced > summary::-webkit-details-marker,
+.tlypay-ps-advanced > summary::marker {
+    display: none;
+    content: "";
+}
+
+.tlypay-ps-admin .tlypay-ps-advanced > summary .tlypay-ps-panel__title {
+    margin: 0;
+}
+
+.tlypay-ps-advanced__chevron {
+    flex: 0 0 auto;
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid #646970;
+    border-bottom: 2px solid #646970;
+    transform: translateY(-2px) rotate(45deg);
+}
+
+.tlypay-ps-advanced[open] > summary {
+    padding-bottom: 8px;
+}
+
+.tlypay-ps-advanced[open] .tlypay-ps-advanced__chevron {
+    transform: translateY(2px) rotate(225deg);
+}
+
+.tlypay-ps-panel .tlypay-ps-advanced__note {
+    margin: 0 24px 16px;
+    color: #646970;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.tlypay-ps-advanced > form {
+    margin: 0 24px 24px;
+}
+
+.tlypay-ps-choice--sites {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+}
+
+.tlypay-ps-choice--sites .tlypay-ps-choice__option {
+    display: flex;
+    height: 100%;
+}
+
+.tlypay-ps-choice--sites .tlypay-ps-choice__card {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 100%;
+}
+
+.tlypay-ps-advanced__disconnect {
+    margin: 4px 24px 24px;
+    padding-top: 20px;
+    border-top: 1px solid #f0c7c7;
+}
+
+.tlypay-ps-admin .tlypay-ps-advanced__disconnect .tlypay-ps-panel__title {
+    color: #b32d2e;
+}
+
+/* Tabs. */
+.tlypay-ps-admin .tlypay-ps-tabs {
+    display: flex;
+    gap: 4px;
+    margin: 16px 0 0;
+    padding: 0;
+    border-bottom: 1px solid #dcdcde;
+}
+
+.tlypay-ps-admin .tlypay-ps-tabs .nav-tab {
+    display: inline-block;
+    padding: 8px 14px;
+    margin-bottom: -1px;
+    border: 1px solid #dcdcde;
+    border-bottom: 0;
+    border-radius: 8px 8px 0 0;
+    background: #f6f7f7;
+    color: #3c434a;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.tlypay-ps-admin .tlypay-ps-tabs .nav-tab-active {
+    background: #fff;
+    color: #1d2327;
+}
+
+/* Feedback and inline notices. */
+.tlypay-ps-admin .notice {
+    margin: 16px 0 0;
+    padding: 10px 14px;
+    border: 1px solid #c3c4c7;
+    border-left-width: 4px;
+    border-radius: 6px;
+    background: #fff;
+}
+
+.tlypay-ps-admin .notice p {
+    margin: 0;
+}
+
+.tlypay-ps-admin .notice-success { border-left-color: #0a7d4b; }
+.tlypay-ps-admin .notice-error { border-left-color: #b32d2e; }
+.tlypay-ps-admin .notice-warning { border-left-color: #9a5b00; }
+.tlypay-ps-admin .notice-info { border-left-color: #5989fe; }
+
+.tlypay-ps-admin .screen-reader-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+}
+
+.tlypay-ps-admin .subsubsub {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 8px;
+    list-style: none;
+    padding: 0;
+}
+
+.tlypay-ps-admin .subsubsub .current {
+    font-weight: 600;
+}
+
+.tlypay-ps-admin .widefat {
+    width: 100%;
+    border: 1px solid #dcdcde;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+}
+
+.tlypay-ps-admin .widefat th {
+    text-align: left;
+    background: #f6f7f7;
+}
+
+.tlypay-ps-admin .tablenav-pages {
+    display: flex;
+    gap: 6px;
+}
+
+.tlypay-ps-admin .tablenav-pages a,
+.tlypay-ps-admin .tablenav-pages span {
+    padding: 4px 8px;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+}
+
+.tlypay-ps-admin .button-link-delete {
+    color: #b32d2e;
+}
+
+/* Checkout mode choice cards. */
+.tlypay-ps-choice {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px;
+    margin: 0 0 16px;
+    padding: 0;
+    border: 0;
+}
+
+.tlypay-ps-choice__option {
+    position: relative;
+    display: block;
+    margin: 0;
+}
+
+.tlypay-ps-choice__input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    border: 0;
+}
+
+.tlypay-ps-choice__card {
+    display: block;
+    position: relative;
+    padding: 14px 44px 14px 16px;
+    border: 1px solid #c3c4c7;
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tlypay-ps-choice__card:hover {
+    border-color: #8c8f94;
+}
+
+.tlypay-ps-choice__input:checked + .tlypay-ps-choice__card {
+    border-color: #5989fe;
+    box-shadow: 0 0 0 1px #5989fe;
+    background: #f5f8ff;
+}
+
+.tlypay-ps-choice__input:focus-visible + .tlypay-ps-choice__card {
+    box-shadow: 0 0 0 1px #5989fe, 0 0 0 4px rgba(89, 137, 254, 0.3);
+}
+
+.tlypay-ps-choice__title {
+    display: block;
+    margin: 0 0 4px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.tlypay-ps-choice__text {
+    display: block;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #646970;
+}
+
+.tlypay-ps-choice__check {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    box-sizing: border-box;
+    width: 18px;
+    height: 18px;
+    border: 2px solid #c3c4c7;
+    border-radius: 50%;
+    background: #fff;
+}
+
+.tlypay-ps-choice__input:checked + .tlypay-ps-choice__card .tlypay-ps-choice__check {
+    border-color: #5989fe;
+    background: radial-gradient(circle, #5989fe 0 4px, transparent 5px);
+}
+
+/* Checkout appearance panel: preview stage, coin tiles, note, text settings and actions. */
+.tlypay-ps-appearance {
+    container-type: inline-size;
+}
+
+.tlypay-ps-appearance [hidden] {
+    display: none !important;
+}
+
+.tlypay-ps-admin .tlypay-ps-appearance .tlypay-ps-panel__title {
+    margin-bottom: 4px;
+}
+
+.tlypay-ps-appearance .tlypay-ps-appearance__desc {
+    margin: 0 0 18px;
+    color: #646970;
+}
+
+.tlypay-ps-appearance__body {
+    display: grid;
+    gap: 20px;
+}
+
+/* Preview stage: the shop's checkout row in a frame, or the fallback. */
+.tlypay-ps-appearance__stage {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 34px 20px 20px;
+    border-radius: 10px;
+    background-color: #f6f7f8;
+    background-image: radial-gradient(#e3e5e8 1px, transparent 1px);
+    background-size: 14px 14px;
+}
+
+.tlypay-ps-appearance__stage-label,
+.tlypay-ps-appearance__stage-hint {
+    position: absolute;
+    top: 10px;
+    font-size: 11px;
+    color: #646970;
+}
+
+.tlypay-ps-appearance__stage-label {
+    left: 14px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.tlypay-ps-appearance__stage-hint {
+    right: 14px;
+}
+
+.tlypay-ps-appearance__stage-inner {
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.tlypay-ps-preview__frame {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    height: 120px;
+    border: 1px solid #dcdcde;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.tlypay-ps-preview__fallback {
+    display: grid;
+    gap: 8px;
+    padding: 14px 16px;
+    border: 1px solid #dcdcde;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.tlypay-ps-preview__row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+}
+
+.tlypay-ps-preview__title {
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.tlypay-ps-preview__icons {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+}
+
+.tlypay-ps-preview__icons img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+}
+
+.tlypay-ps-preview__names {
+    color: #3c434a;
+}
+
+/* Coin tiles in two groups: accepted by the TLY Pay store, and not enabled there yet. */
+.tlypay-ps-appearance__picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px 36px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.tlypay-ps-appearance .tlypay-ps-appearance__group-title {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #3c434a;
+}
+
+.tlypay-ps-appearance__dot {
+    flex: none;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #1a7f37;
+}
+
+.tlypay-ps-appearance__dot--off {
+    background: none;
+    box-shadow: inset 0 0 0 1.5px #c3c4c7;
+}
+
+.tlypay-ps-appearance__coins {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tlypay-ps-appearance .tlypay-ps-coin {
+    position: relative;
+    display: block;
+    margin: 0;
+    cursor: pointer;
+    user-select: none;
+}
+
+.tlypay-ps-appearance .tlypay-ps-coin__input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    border: 0;
+}
+
+.tlypay-ps-coin__tile {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    box-sizing: border-box;
+    width: 72px;
+    height: 68px;
+    border: 1px solid #dcdcde;
+    border-radius: 10px;
+    background: #fff;
+    transition: border-color 0.12s, background 0.12s, box-shadow 0.12s, transform 0.08s;
+}
+
+.tlypay-ps-coin__icon {
+    display: block;
+    width: 26px;
+    height: 26px;
+}
+
+.tlypay-ps-coin__name {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1;
+    color: #3c434a;
+}
+
+.tlypay-ps-coin__check {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    display: grid;
+    place-items: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #4a78eb;
+    box-shadow: 0 0 0 2px #fff;
+    transform: scale(0);
+    transition: transform 0.12s ease-out;
+}
+
+.tlypay-ps-coin__check svg {
+    width: 10px;
+    height: 10px;
+}
+
+.tlypay-ps-coin:hover .tlypay-ps-coin__tile {
+    border-color: #8c8f94;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.tlypay-ps-coin:active .tlypay-ps-coin__tile {
+    transform: scale(0.97);
+}
+
+.tlypay-ps-coin .tlypay-ps-coin__input:checked + .tlypay-ps-coin__tile {
+    border-color: #5989fe;
+    background: #f5f8ff;
+    box-shadow: inset 0 0 0 1px #5989fe;
+}
+
+.tlypay-ps-coin__input:checked + .tlypay-ps-coin__tile .tlypay-ps-coin__name {
+    color: #1d2327;
+}
+
+.tlypay-ps-coin__input:checked + .tlypay-ps-coin__tile .tlypay-ps-coin__check {
+    transform: none;
+}
+
+.tlypay-ps-coin__input:focus-visible + .tlypay-ps-coin__tile {
+    outline: 2px solid #4a78eb;
+    outline-offset: 2px;
+}
+
+/* One contextual note, only when it matters. */
+.tlypay-ps-appearance .tlypay-ps-appearance__note {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 16px 0 0;
+    padding: 9px 12px;
+    border-radius: 8px;
+}
+
+.tlypay-ps-appearance__note svg {
+    flex: none;
+    width: 15px;
+    height: 15px;
+    margin-top: 2px;
+}
+
+.tlypay-ps-appearance .tlypay-ps-appearance__note--warn {
+    color: #9a5b00;
+    background: #fff4e0;
+}
+
+.tlypay-ps-appearance__enable {
+    font-weight: 600;
+    white-space: nowrap;
+    color: inherit;
+}
+
+.tlypay-ps-appearance__enable::after {
+    content: " \2197";
+}
+
+.tlypay-ps-appearance .tlypay-ps-appearance__note--quiet {
+    color: #646970;
+    background: #f6f7f8;
+}
+
+/* Text settings, collapsed by default; the summary shows the current values. */
+.tlypay-ps-appearance__text {
+    margin-top: 16px;
+    border: 1px solid #dcdcde;
+    border-radius: 10px;
+}
+
+.tlypay-ps-appearance__text > summary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-weight: 600;
+    color: #3c434a;
+    cursor: pointer;
+    list-style: none;
+}
+
+.tlypay-ps-appearance__text > summary::-webkit-details-marker {
+    display: none;
+}
+
+.tlypay-ps-appearance__text > summary:hover {
+    background: #f6f7f8;
+}
+
+.tlypay-ps-appearance__text > summary:focus-visible {
+    outline: 2px solid #4a78eb;
+    outline-offset: 2px;
+}
+
+.tlypay-ps-appearance__chevron {
+    flex: none;
+    width: 14px;
+    height: 14px;
+    color: #646970;
+    transition: transform 0.15s;
+}
+
+.tlypay-ps-appearance__text[open] .tlypay-ps-appearance__chevron {
+    transform: rotate(90deg);
+}
+
+.tlypay-ps-appearance__text-label {
+    flex: none;
+}
+
+.tlypay-ps-appearance__values {
+    min-width: 0;
+    margin-left: auto;
+    overflow: hidden;
+    font-weight: 400;
+    color: #646970;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.tlypay-ps-appearance__values-names::before {
+    content: "\00b7";
+    margin: 0 0.4em;
+}
+
+.tlypay-ps-appearance__text[open] .tlypay-ps-appearance__values {
+    display: none;
+}
+
+.tlypay-ps-appearance__text-body {
+    display: grid;
+    gap: 16px;
+    padding: 6px 14px 16px 34px;
+}
+
+.tlypay-ps-appearance .tlypay-ps-appearance__field > label {
+    display: block;
+    margin: 0 0 4px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #3c434a;
+}
+
+.tlypay-ps-appearance__field-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 12px;
+}
+
+.tlypay-ps-appearance .tlypay-ps-appearance__input {
+    width: 300px;
+    max-width: 100%;
+    min-height: 34px;
+    margin: 0;
+    padding: 0 10px;
+    border: 1px solid #8c8f94;
+    border-radius: 6px;
+    font: inherit;
+    color: #1d2327;
+    background: #fff;
+}
+
+.tlypay-ps-appearance .tlypay-ps-appearance__input:focus {
+    border-color: #4a78eb;
+    box-shadow: none;
+    outline: 2px solid #5989fe;
+    outline-offset: 0;
+}
+
+.tlypay-ps-appearance__meta,
+.tlypay-ps-appearance .tlypay-ps-appearance__reset {
+    font-size: 12px;
+}
+
+.tlypay-ps-appearance__meta {
+    color: #646970;
+}
+
+.tlypay-ps-appearance .tlypay-ps-appearance__reset {
+    padding: 0;
+    border: 0;
+    color: #4a78eb;
+    text-decoration: none;
+}
+
+.tlypay-ps-appearance .tlypay-ps-appearance__switch {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0;
+    font-weight: 400;
+    color: #1d2327;
+    cursor: pointer;
+}
+
+.tlypay-ps-appearance .tlypay-ps-appearance__switch-input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    border: 0;
+}
+
+.tlypay-ps-appearance__switch-track {
+    position: relative;
+    flex: none;
+    width: 34px;
+    height: 20px;
+    margin-top: 1px;
+    border-radius: 99px;
+    background: #c3c4c7;
+    transition: background 0.12s;
+}
+
+.tlypay-ps-appearance__switch-track::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    transition: transform 0.12s;
+}
+
+.tlypay-ps-appearance__switch-input:checked + .tlypay-ps-appearance__switch-track {
+    background: #4a78eb;
+}
+
+.tlypay-ps-appearance__switch-input:checked + .tlypay-ps-appearance__switch-track::after {
+    transform: translateX(14px);
+}
+
+.tlypay-ps-appearance__switch-input:focus-visible + .tlypay-ps-appearance__switch-track {
+    outline: 2px solid #4a78eb;
+    outline-offset: 2px;
+}
+
+.tlypay-ps-appearance__switch small {
+    display: block;
+    font-size: 12px;
+    color: #646970;
+}
+
+/* Actions: Save and its state on the left, the quiet Sync on the right. */
+.tlypay-ps-appearance__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+    margin-top: 18px;
+}
+
+.tlypay-ps-appearance__actions .btn-primary:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+.tlypay-ps-appearance__save {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+}
+
+.tlypay-ps-appearance__status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #646970;
+}
+
+.tlypay-ps-appearance__status:empty {
+    display: none;
+}
+
+.tlypay-ps-appearance__status::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #dba617;
+}
+
+.tlypay-ps-appearance__sync {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 36px;
+    margin: 0 0 0 auto;
+    padding: 0 12px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    background: none;
+    font: inherit;
+    font-weight: 500;
+    color: #4a78eb;
+    cursor: pointer;
+}
+
+.tlypay-ps-appearance__sync:hover:not(:disabled) {
+    background: #e9effe;
+}
+
+.tlypay-ps-appearance__sync:focus-visible {
+    outline: 2px solid #4a78eb;
+    outline-offset: 2px;
+}
+
+.tlypay-ps-appearance__sync:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.tlypay-ps-appearance__sync svg {
+    width: 14px;
+    height: 14px;
+}
+
+.tlypay-ps-appearance__sync.is-busy svg {
+    animation: tlypay-ps-spin 0.7s linear infinite;
+}
+
+@keyframes tlypay-ps-spin {
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Not connected, or no accepted coin yet. */
+.tlypay-ps-appearance__empty {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    border-radius: 10px;
+    color: #646970;
+    background: #f6f7f8;
+}
+
+.tlypay-ps-appearance__empty-icons {
+    display: inline-flex;
+    flex: none;
+}
+
+.tlypay-ps-appearance__empty-icons img {
+    width: 24px;
+    height: 24px;
+    margin-left: -6px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px #f6f7f8;
+    filter: grayscale(1);
+    opacity: 0.6;
+}
+
+.tlypay-ps-appearance__empty-icons img:first-child {
+    margin-left: 0;
+}
+
+/* Narrow panel (phone, or a narrow column): tiles wrap and Sync drops below Save. */
+@container (max-width: 700px) {
+
+    .tlypay-ps-appearance__actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .tlypay-ps-appearance__sync {
+        margin-left: 0;
+    }
+}
+
+/* Orders list. */
+.tlypay-ps-admin .tlypay-ps-orders__filters {
+    margin: 16px 0 12px;
+}
+
+/* The table never widens the page: long references and Payment IDs break inside their cells, and anything
+   still too wide scrolls inside the bordered box instead of the whole back office page. */
+/* Positioned so absolutely placed cell content (screen reader labels) scrolls with the table instead of widening the page. */
+.tlypay-ps-orders-scroll {
+    position: relative;
+    overflow-x: auto;
+    border: 1px solid #dcdcde;
+    border-radius: 12px;
+}
+
+.tlypay-ps-admin .tlypay-ps-orders {
+    margin: 0;
+    border: 0;
+}
+
+.tlypay-ps-orders code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-all;
+}
+
+.tlypay-ps-orders th {
+    white-space: nowrap;
+}
+
+.tlypay-ps-orders th,
+.tlypay-ps-orders td {
+    padding: 12px 16px;
+    vertical-align: middle;
+}
+
+.tlypay-ps-orders__order a {
+    text-decoration: none;
+}
+
+.tlypay-ps-orders__payment code {
+    padding: 2px 6px;
+    font-size: 12px;
+    background: #f0f0f1;
+}
+
+.tlypay-ps-orders__actions {
+    text-align: right;
+}
+
+.tlypay-ps-admin .tablenav {
+    height: auto;
+    margin: 12px 0 0;
+}
+
+.tlypay-ps-empty {
+    margin-top: 16px;
+    padding: 40px 24px;
+    text-align: center;
+}
+
+.tlypay-ps-empty .tlypay-ps-panel__title {
+    margin-bottom: 4px;
+}
+
+.tlypay-ps-empty p {
+    max-width: 520px;
+    margin: 0 auto;
+    color: #50575e;
+}
+
+.tlypay-ps-admin .tlypay-ps-back {
+    margin: 16px 0 0;
+}
+
+/* Order detail. */
+.tlypay-ps-detail {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.tlypay-ps-detail__wide {
+    grid-column: 1 / -1;
+}
+
+.tlypay-ps-facts {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 8px 20px;
+    margin: 0 0 16px;
+}
+
+.tlypay-ps-facts dt {
+    font-weight: 500;
+    color: #646970;
+}
+
+.tlypay-ps-facts dd {
+    margin: 0;
+    color: #1d2327;
+}
+
+.tlypay-ps-facts code {
+    font-size: 12px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-all;
+}
+
+.tlypay-ps-facts__meta {
+    margin-left: 8px;
+    font-size: 12px;
+    color: #646970;
+}
+
+.tlypay-ps-admin .tlypay-ps-panel__subtitle {
+    margin: 16px 0 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.tlypay-ps-timeline {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tlypay-ps-timeline__item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    padding: 10px 0;
+    border-top: 1px solid #f0f0f1;
+}
+
+.tlypay-ps-timeline__item:first-child {
+    border-top: 0;
+}
+
+.tlypay-ps-timeline__time {
+    color: #3c434a;
+}
+
+.tlypay-ps-timeline__outcome {
+    font-size: 12px;
+    color: #646970;
+}
+
+@media (max-width: 600px) {
+
+    .notice.tlypay-ps-setup-banner {
+        align-items: flex-start;
+    }
+
+    .tlypay-ps-setup-banner__mark {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+    }
+
+    .tlypay-ps-setup-banner__mark img {
+        width: 38px;
+    }
+
+    .tlypay-ps-hero {
+        padding: 18px;
+    }
+
+    .tlypay-ps-hero__mark {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+    }
+
+    .tlypay-ps-hero__mark img {
+        width: 38px;
+    }
+
+    .tlypay-ps-panel {
+        padding: 18px;
+    }
+
+    .tlypay-ps-choice--sites {
+        grid-template-columns: 1fr;
+    }
+
+    .tlypay-ps-facts {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .tlypay-ps-facts dd {
+        margin-bottom: 8px;
+    }
+}
