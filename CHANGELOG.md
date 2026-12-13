@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Customers now see "Opening payment window..." on the Place Order button while your shop prepares their payment.
+
 ## 1.0.0
 
 - First public release, for PrestaShop 9.0, 9.1 and 9.2. Adds the Crypto payment option: customers

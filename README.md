@@ -4,7 +4,7 @@ Accept crypto payments in PrestaShop 9. The module adds the **Crypto payment** o
 
 Install the module using the ZIP from the TLY Pay merchant app. This repository contains the exact files in each released ZIP, so you can review what you install.
 
-Version 1.0.0, technical name `tlypay`, AFL-3.0 license. Release notes are in [CHANGELOG.md](CHANGELOG.md). More information: https://tlypay.com/integrations/prestashop
+Version 1.0.1, technical name `tlypay`, AFL-3.0 license. Release notes are in [CHANGELOG.md](CHANGELOG.md). More information: https://tlypay.com/integrations/prestashop
 
 ## Requirements
 

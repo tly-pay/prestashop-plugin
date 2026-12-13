@@ -2,7 +2,7 @@
     "name": "tly-pay/prestashop-module",
     "description": "TLY Pay payment integration for PrestaShop",
     "type": "prestashop-module",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "AFL-3.0",
     "require": {
         "php": ">=8.3",

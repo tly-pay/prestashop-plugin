@@ -2,7 +2,7 @@
 <module>
     <name>tlypay</name>
     <displayName><![CDATA[TLY Pay]]></displayName>
-    <version><![CDATA[1.0.0]]></version>
+    <version><![CDATA[1.0.1]]></version>
     <description><![CDATA[Accept crypto payments at checkout with TLY Pay. Orders update automatically when a payment is confirmed.]]></description>
     <author><![CDATA[TLY Pay]]></author>
     <tab><![CDATA[payments_gateways]]></tab>

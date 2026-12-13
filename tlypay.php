@@ -68,7 +68,7 @@ class Tlypay extends PaymentModule
     {
         $this->name = 'tlypay';
         $this->tab = 'payments_gateways';
-        $this->version = '1.0.0';
+        $this->version = '1.0.1';
         $this->author = 'TLY Pay';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -285,7 +285,9 @@ class Tlypay extends PaymentModule
             'timeoutMs' => $release->widgetActionTimeoutSecs * 1000,
             'paidStatuses' => ['paid', 'overpaid'],
             'formId' => 'tlypay-checkout-form',
-            'text' => $this->paymentNotices(),
+            'text' => $this->paymentNotices() + [
+                'opening' => $this->trans('Opening payment window...', [], 'Modules.Tlypay.Shop'),
+            ],
         ]]);
         $controller->registerJavascript('module-tlypay-checkout', 'modules/' . $this->name . '/views/js/checkout.js',
             ['position' => 'bottom', 'priority' => 200, 'version' => $this->version]);

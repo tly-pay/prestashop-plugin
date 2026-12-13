@@ -122,6 +122,7 @@
                     return;
                 }
                 closed = true;
+                window.clearTimeout(timer);
                 resolve({
                     paymentStatus: outcome && typeof outcome.paymentStatus === 'string' ? outcome.paymentStatus : null
                 });
@@ -165,12 +166,31 @@
         form.parentNode.insertBefore(alert, form);
     }
 
-    /** PrestaShop greys out Place Order before it submits the payment form; placing again must look possible. */
-    function restoreConfirmation() {
-        var buttons = document.querySelectorAll ? document.querySelectorAll('#payment-confirmation button') : [];
-        for (var i = 0; i < buttons.length; i++) {
-            buttons[i].classList.remove('disabled');
-        }
+    /** PrestaShop adds the disabled class before submitting. Keep the theme's original label and icons. */
+    function showOpening() {
+        var buttons = document.querySelectorAll('#payment-confirmation button');
+        var resets = Array.from(buttons, function (button) {
+            var contents = Array.from(button.childNodes);
+            var disabled = button.disabled;
+            var previousBusy = button.getAttribute('aria-busy');
+            button.disabled = true;
+            button.classList.add('disabled');
+            button.setAttribute('aria-busy', 'true');
+            button.textContent = text.opening;
+            return function () {
+                button.replaceChildren(...contents);
+                button.disabled = disabled;
+                button.classList.remove('disabled');
+                if (previousBusy === null) {
+                    button.removeAttribute('aria-busy');
+                } else {
+                    button.setAttribute('aria-busy', previousBusy);
+                }
+            };
+        });
+        return function () {
+            resets.splice(0).forEach(function (reset) { reset(); });
+        };
     }
 
     function nativeSubmit(form) {
@@ -210,37 +230,41 @@
             return Promise.resolve('busy');
         }
         busy = true;
-        var finish = function (value) {
-            busy = false;
-            return value;
-        };
+        var restore = showOpening();
         return place(form).then(function (result) {
             if (result === null) {
-                return finish('paid');
+                return 'paid';
             }
             if (result.mode !== 'embedded' || typeof result.return_url !== 'string') {
                 window.location.assign(result.hosted_url);
-                return finish('hosted');
+                return 'hosted';
             }
-            return open(result.payment_id).then(function (outcome) {
+            return open(result.payment_id, restore).then(function (outcome) {
+                // A close can arrive before the mount promise resolves.
+                restore();
                 if (paid(outcome.paymentStatus)) {
                     window.location.assign(result.return_url);
-                    return finish('paid');
+                    return 'paid';
                 }
                 var status = outcome.paymentStatus;
                 var stopped = ['partially_paid', 'expired', 'cancelled', 'review_required'].indexOf(status) !== -1;
                 notice(form, (stopped ? text[status] : text.closed) || '');
-                if (!stopped) {
-                    restoreConfirmation();
+                if (stopped) {
+                    document.querySelectorAll('#payment-confirmation button').forEach(function (button) {
+                        button.classList.add('disabled');
+                    });
                 }
-                return finish('closed');
+                return 'closed';
             }, function () {
                 window.location.assign(result.hosted_url);
-                return finish('fallback');
+                return 'fallback';
             });
         }, function () {
             nativeSubmit(form);
-            return finish('native');
+            return 'native';
+        }).finally(function () {
+            restore();
+            busy = false;
         });
     }
 
